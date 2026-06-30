@@ -54,22 +54,6 @@ Smart-Parking-System/
 
 ---
 
-## Installation
-
-1. Clone the repository.
-
-```bash
-git clone https://github.com/your-username/Smart-Parking-System.git
-```
-
-2. Open the project using Qt Creator.
-
-3. Build the project.
-
-4. Run the application.
-
----
-
 ## Learning Objectives
 
 This project was developed to demonstrate the practical implementation of:
